@@ -1,5 +1,9 @@
 grammar MiniLang;
 
+@header {
+package org.example;
+}
+
 // Entry point
 program: declaration* mainStart EOF;
 

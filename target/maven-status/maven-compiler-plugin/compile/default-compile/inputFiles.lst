@@ -1,5 +1,5 @@
-/home/abade/Documents/Programas/LP/ANTLR/target/generated-sources/antlr4/MiniLangLexer.java
-/home/abade/Documents/Programas/LP/ANTLR/target/generated-sources/antlr4/MiniLangParser.java
-/home/abade/Documents/Programas/LP/ANTLR/src/main/java/org/example/Main.java
-/home/abade/Documents/Programas/LP/ANTLR/target/generated-sources/antlr4/MiniLangBaseListener.java
-/home/abade/Documents/Programas/LP/ANTLR/target/generated-sources/antlr4/MiniLangListener.java
+/home/abade/Documents/Programas/LP/src/main/java/org/example/Main.java
+/home/abade/Documents/Programas/LP/target/generated-sources/antlr4/org/example/MiniLangLexer.java
+/home/abade/Documents/Programas/LP/target/generated-sources/antlr4/org/example/MiniLangBaseListener.java
+/home/abade/Documents/Programas/LP/target/generated-sources/antlr4/org/example/MiniLangListener.java
+/home/abade/Documents/Programas/LP/target/generated-sources/antlr4/org/example/MiniLangParser.java
